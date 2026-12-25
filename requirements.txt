@@ -1,0 +1,4 @@
+tensorflow>=2.12
+keras
+numpy
+h5py
